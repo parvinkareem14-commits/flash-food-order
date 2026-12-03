@@ -1,0 +1,26 @@
+{
+  "name": "flash-restaurant",
+  "version": "1.0.0",
+  "description": "Flash Restaurant - Self Ordering System with Order Token Verification",
+  "scripts": {
+    "dev": "concurrently -n \"BACKEND,FRONTEND\" -c \"yellow,cyan\" \"npm run backend\" \"npm run frontend\"",
+    "start": "node backend/server.js",
+    "backend": "npm run dev --prefix backend",
+    "frontend": "npm run dev --prefix frontend",
+    "test-workflow": "npm run test-workflow --prefix backend"
+  },
+  "keywords": [
+    "mern",
+    "restaurant",
+    "self-ordering",
+    "token-verification",
+    "react",
+    "express",
+    "mongodb"
+  ],
+  "author": "Farhana Parvin F",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
